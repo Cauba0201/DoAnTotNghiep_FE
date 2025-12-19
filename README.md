@@ -10,63 +10,6 @@ Giới thiệu đồ án
 
 ### CẤU TRÚC TRONG SOURCE CODE 📊
 
-#### [TailAdmin React PRO](https://react-demo.tailadmin.com/)
-src/
-├── components/
-│   ├── atoms/          # Smallest building blocks (e.g., buttons, inputs)
-│   │   ├── Button/
-│   │   │   ├── Button.tsx
-│   │   │   ├── Button.test.tsx
-│   │   │   ├── Button.module.css (if using CSS Modules)
-│   │   │   └── index.ts
-│   │   └── Input/
-│   │       ├── Input.tsx
-│   │       └── index.ts
-│   │
-│   ├── molecules/      # Composed from atoms (e.g., form groups)
-│   │   ├── InputGroup/
-│   │   │   ├── InputGroup.tsx
-│   │   │   ├── InputGroup.test.tsx
-│   │   │   ├── InputGroup.module.css
-│   │   │   └── index.ts
-│   │   └── Navbar/
-│   │       ├── Navbar.tsx
-│   │       └── index.ts
-│   │
-│   ├── organisms/      # Composed from atoms & molecules (e.g., headers)
-│   │   └── Header/
-│   │       ├── Header.tsx
-│   │       ├── Header.test.tsx
-│   │       └── index.ts
-│   │
-│   └── templates/      # Page-level layouts
-│       └── MainLayout/
-│           ├── MainLayout.tsx
-│           └── index.ts
-│
-├── pages/              # Next.js pages (route handlers)
-│   ├── index.tsx
-│   ├── about.tsx
-│   └── products/
-│       └── [id].tsx
-│
-├── hooks/              # Custom React hooks
-│   └── useFetch.ts
-│
-├── contexts/           # Context API providers
-│   └── AuthContext.tsx
-│
-├── styles/             # Global styles
-│   ├── globals.css
-│   └── theme.ts
-│
-├── utils/              # Helper functions
-│   └── formatDate.ts
-│
-├── public/ 
-│
-└── next.config.js      # Next.js configuration
-
 ___
 
 #### [Công Nghệ Được Sử Dụng Trong Dự Án]
